@@ -1,0 +1,57 @@
+{
+    "name": "ELRS-CRSF",
+    "version": "1.0.0",
+    "description": "Platform-agnostic CRSF protocol library for ExpressLRS receivers and transmitters. Parse RC channels, link statistics, and build telemetry frames.",
+    "keywords": [
+        "elrs",
+        "expresslrs",
+        "crsf",
+        "crossfire",
+        "rc",
+        "telemetry",
+        "fpv",
+        "drone",
+        "receiver",
+        "transmitter"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/amcchord/ELRS-CRSF.git"
+    },
+    "authors": [
+        {
+            "name": "Austin McChord",
+            "maintainer": true
+        }
+    ],
+    "license": "MIT",
+    "homepage": "https://github.com/amcchord/ELRS-CRSF",
+    "frameworks": "arduino",
+    "platforms": [
+        "espressif32",
+        "espressif8266",
+        "atmelsam",
+        "teensy",
+        "ststm32",
+        "atmelavr",
+        "raspberrypi"
+    ],
+    "headers": "ELRS_CRSF.h",
+    "examples": [
+        {
+            "name": "BasicReceiver",
+            "base": "examples/BasicReceiver",
+            "files": ["BasicReceiver.ino"]
+        },
+        {
+            "name": "TelemetryDemo",
+            "base": "examples/TelemetryDemo",
+            "files": ["TelemetryDemo.ino"]
+        },
+        {
+            "name": "BindMode",
+            "base": "examples/BindMode",
+            "files": ["BindMode.ino"]
+        }
+    ]
+}

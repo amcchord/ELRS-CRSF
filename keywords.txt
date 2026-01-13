@@ -1,0 +1,96 @@
+#######################################
+# Syntax Coloring Map for ELRS-CRSF
+#######################################
+
+#######################################
+# Classes (KEYWORD1)
+#######################################
+
+CrsfParser	KEYWORD1
+CrsfTelemetry	KEYWORD1
+CrsfCrc	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+# CrsfParser methods
+processByte	KEYWORD2
+update	KEYWORD2
+reset	KEYWORD2
+getChannel	KEYWORD2
+getChannelUs	KEYWORD2
+getLinkStats	KEYWORD2
+getFrameStats	KEYWORD2
+getRssiDbm	KEYWORD2
+getLinkQuality	KEYWORD2
+hasRfLink	KEYWORD2
+getState	KEYWORD2
+getStateString	KEYWORD2
+requestBind	KEYWORD2
+needsSendBind	KEYWORD2
+markBindSent	KEYWORD2
+buildBindCommand	KEYWORD2
+setChannelsCallback	KEYWORD2
+setLinkStatsCallback	KEYWORD2
+setRawFrameCallback	KEYWORD2
+getFrameTypeName	KEYWORD2
+
+# CrsfTelemetry methods
+buildBatteryFrame	KEYWORD2
+buildGpsFrame	KEYWORD2
+buildAttitudeFrame	KEYWORD2
+buildVariometerFrame	KEYWORD2
+buildBaroAltitudeFrame	KEYWORD2
+buildFlightModeFrame	KEYWORD2
+
+# CrsfCrc methods
+calculate	KEYWORD2
+
+#######################################
+# Structures (KEYWORD3)
+#######################################
+
+CrsfLinkStats	KEYWORD3
+CrsfFrameStats	KEYWORD3
+CrsfChannels	KEYWORD3
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+# Sync byte
+CRSF_SYNC_BYTE	LITERAL1
+
+# Frame types
+CRSF_FRAMETYPE_GPS	LITERAL1
+CRSF_FRAMETYPE_BATTERY_SENSOR	LITERAL1
+CRSF_FRAMETYPE_LINK_STATISTICS	LITERAL1
+CRSF_FRAMETYPE_RC_CHANNELS_PACKED	LITERAL1
+CRSF_FRAMETYPE_ATTITUDE	LITERAL1
+CRSF_FRAMETYPE_FLIGHT_MODE	LITERAL1
+CRSF_FRAMETYPE_DEVICE_PING	LITERAL1
+CRSF_FRAMETYPE_DEVICE_INFO	LITERAL1
+CRSF_FRAMETYPE_PARAMETER_SETTINGS	LITERAL1
+CRSF_FRAMETYPE_COMMAND	LITERAL1
+CRSF_FRAMETYPE_VARIO	LITERAL1
+CRSF_FRAMETYPE_BARO_ALTITUDE	LITERAL1
+
+# Addresses
+CRSF_ADDRESS_BROADCAST	LITERAL1
+CRSF_ADDRESS_FLIGHT_CONTROLLER	LITERAL1
+CRSF_ADDRESS_RADIO_TRANSMITTER	LITERAL1
+CRSF_ADDRESS_CRSF_RECEIVER	LITERAL1
+CRSF_ADDRESS_CRSF_TRANSMITTER	LITERAL1
+
+# Channel values
+CRSF_CHANNEL_VALUE_MIN	LITERAL1
+CRSF_CHANNEL_VALUE_MID	LITERAL1
+CRSF_CHANNEL_VALUE_MAX	LITERAL1
+CRSF_NUM_CHANNELS	LITERAL1
+
+# States
+CRSF_STATE_NO_SERIAL	LITERAL1
+CRSF_STATE_NO_LINK	LITERAL1
+CRSF_STATE_BINDING	LITERAL1
+CRSF_STATE_CONNECTED	LITERAL1
